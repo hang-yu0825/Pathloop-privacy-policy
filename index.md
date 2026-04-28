@@ -7,7 +7,8 @@ title: Pathloop · 連連通 — Privacy & Support
 
 A relaxing N×N flow-connect puzzle game for iOS.
 
-**Contact / 聯絡 / 联系**：[dingyuhang.it@gmail.com](mailto:dingyuhang.it@gmail.com)
+**Developer / 開發者 / 开发者**: DING-YU HANG
+**Contact / 聯絡 / 联系**: [dingyuhang.it@gmail.com](mailto:dingyuhang.it@gmail.com)
 
 **Language**: [English](#english) · [繁體中文](#繁體中文) · [简体中文](#简体中文)
 
@@ -21,8 +22,8 @@ A relaxing N×N flow-connect puzzle game for iOS.
 
 _Last updated: 2026-04-28_
 
-This Privacy Policy describes how Pathloop ("we", "the app") handles
-information when you use our mobile application.
+This Privacy Policy describes how Pathloop, operated by **DING-YU HANG**
+("we", "the app"), handles information when you use our mobile application.
 
 #### 1. Information We Collect
 
@@ -107,7 +108,7 @@ English, Traditional Chinese, Simplified Chinese. Switch under
 
 _最後更新：2026-04-28_
 
-本隱私政策說明連連通（「我們」、「本應用程式」）在您使用我們的行動應用程式時如何處理資訊。
+本隱私政策說明連連通（由 **DING-YU HANG** 經營，以下簡稱「我們」、「本應用程式」）在您使用我們的行動應用程式時如何處理資訊。
 
 #### 1. 我們收集的資訊
 
@@ -177,7 +178,7 @@ _最後更新：2026-04-28_
 
 _最后更新：2026-04-28_
 
-本隐私政策说明连连通（"我们"、"本应用程序"）在您使用我们的移动应用程序时如何处理信息。
+本隐私政策说明连连通（由 **DING-YU HANG** 运营，以下简称"我们"、"本应用程序"）在您使用我们的移动应用程序时如何处理信息。
 
 #### 1. 我们收集的信息
 
