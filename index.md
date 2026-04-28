@@ -38,7 +38,7 @@ device** only:
 - Whether you have purchased "Remove Ads"
 
 This data never leaves your device and is removed when you uninstall the
-app or use the in-app "Reset Progress" feature.
+app.
 
 #### 2. Third-Party Services
 
@@ -64,7 +64,6 @@ children.
 
 You may at any time:
 
-- Reset all local progress via Settings → Reset Progress
 - Uninstall the app to erase all local data
 - Disable personalised advertising in your device settings
 
@@ -87,9 +86,6 @@ version, and steps to reproduce. We respond within 3 business days.
 **How do I restore "Remove Ads" on a new device?**
 Open the app → ⚙ Settings → **Restore Purchase**. Sign in with the same
 Apple ID / Google account.
-
-**How do I reset my progress?**
-⚙ Settings → **Reset Progress**. This is permanent.
 
 **Can I play offline?**
 Yes — no network connection required. Ads simply won't show offline.
@@ -120,7 +116,7 @@ _最後更新：2026-04-28_
 - 所選語言
 - 是否已購買「移除廣告」
 
-這些資料絕不會離開您的裝置，並會在您解除安裝應用程式或使用「重置進度」功能時移除。
+這些資料絕不會離開您的裝置，並會在您解除安裝應用程式時移除。
 
 #### 2. 第三方服務
 
@@ -138,7 +134,6 @@ _最後更新：2026-04-28_
 
 您可以隨時：
 
-- 透過 設定 → 重置進度 重置所有本地進度
 - 解除安裝應用程式以擦除所有本地資料
 - 在裝置設定中停用個人化廣告
 
@@ -158,9 +153,6 @@ _最後更新：2026-04-28_
 
 **如何在新裝置上恢復「移除廣告」？**
 開啟應用程式 → ⚙ 設定 → **恢復購買**。請使用最初購買時所用的 Apple ID / Google 帳號登入。
-
-**如何重置進度？**
-⚙ 設定 → **重置進度**。此操作無法復原。
 
 **可以離線玩嗎？**
 可以 — 無需網路連線。離線時廣告就不會顯示。
@@ -190,7 +182,7 @@ _最后更新：2026-04-28_
 - 所选语言
 - 是否已购买"移除广告"
 
-这些数据绝不会离开您的设备，并会在您卸载应用程序或使用"重置进度"功能时移除。
+这些数据绝不会离开您的设备，并会在您卸载应用程序时移除。
 
 #### 2. 第三方服务
 
@@ -208,7 +200,6 @@ _最后更新：2026-04-28_
 
 您可以随时：
 
-- 通过 设置 → 重置进度 重置所有本地进度
 - 卸载应用程序以擦除所有本地数据
 - 在设备设置中停用个性化广告
 
@@ -228,9 +219,6 @@ _最后更新：2026-04-28_
 
 **如何在新设备上恢复"移除广告"？**
 打开应用程序 → ⚙ 设置 → **恢复购买**。请使用最初购买时所用的 Apple ID / Google 账号登录。
-
-**如何重置进度？**
-⚙ 设置 → **重置进度**。此操作无法撤销。
 
 **可以离线玩吗？**
 可以 — 无需网络连接。离线时广告就不会显示。
